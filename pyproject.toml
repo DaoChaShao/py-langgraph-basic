@@ -6,7 +6,9 @@ authors = [{ name = "Shawn Yu" }]
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "langchain-deepseek>=1.1.0",
     "langgraph>=1.2.11",
+    "pyyaml>=6.0.3",
 ]
 
 [tool.git-changelog]
