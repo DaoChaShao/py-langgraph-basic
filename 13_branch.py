@@ -38,7 +38,7 @@ class Output(BaseModel):
 def upper_words(state: Input) -> State:
     """ Upper the words. """
     current = [word.upper() for word in state.text]
-    return State(path=[state.site, "upper_words", ], current=current)
+    return State(path=[state.site, "upper_words"], current=current)
 
 
 def capitalise_words(state: State) -> Output:
