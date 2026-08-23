@@ -1,10 +1,15 @@
 <!-- insertion marker -->
 <a name="0.1.0"></a>
 
-## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-22)
+## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-23)
 
 ### Features
 
+- **graph:** add deferred execution graph with parallel processing ([a3ca65c](https://github.com/DaoChaShao/py-langgraph-basic/commit/a3ca65cb226348f42b1f479424ca3218863c8aa7))
+- **graph:** add conditional branching workflow with DeepSeek integration ([94d8718](https://github.com/DaoChaShao/py-langgraph-basic/commit/94d87186f1953ba26249b5d0961e9cfdd8684890))
+- **graph:** add conditional branching example with parallel processing ([81f5527](https://github.com/DaoChaShao/py-langgraph-basic/commit/81f5527acc5323124aff6189c7e3902b8d5db30d))
+- **graph:** add conditional branching example with LangGraph ([ebc3462](https://github.com/DaoChaShao/py-langgraph-basic/commit/ebc3462aa8b38cd8f9980d68cd4adbc79dfaaeb3))
+- **graph:** implement langgraph workflow with state management and DeepSeek AI integration ([06c8db8](https://github.com/DaoChaShao/py-langgraph-basic/commit/06c8db8b040fd11b4ba64625036cb2e27d58c792))
 - **deps:** add httpcore2 httpx2 and jiter dependencies ([db7f403](https://github.com/DaoChaShao/py-langgraph-basic/commit/db7f40360565d5a674fa0db9c05e04dc2b85c557))
 - **deps:** add langchain-deepseek and pyyaml dependencies ([8f2f5d8](https://github.com/DaoChaShao/py-langgraph-basic/commit/8f2f5d8b05a7a5c5be8faf6ff0457904c2656b86))
 - generate graph png ([e12c432](https://github.com/DaoChaShao/py-langgraph-basic/commit/e12c4329c65a5f02be914edfdfeaecec4b2dd11c))
