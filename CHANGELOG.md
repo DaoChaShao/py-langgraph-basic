@@ -1,10 +1,16 @@
 <!-- insertion marker -->
 <a name="0.1.0"></a>
 
-## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-23)
+## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-24)
 
 ### Features
 
+- **deps:** add langchain dependency to project ([e86b88f](https://github.com/DaoChaShao/py-langgraph-basic/commit/e86b88f265d331f15a78084d20cb50e1944893eb))
+- **dependencies:** add langchain dependency to project ([9dda4b5](https://github.com/DaoChaShao/py-langgraph-basic/commit/9dda4b5bf54bdd51f3cf895ed2bbb0c0c4a6c02c))
+- **tool:** add new Python script for DeepSeek integration and tool handling ([0ad93e6](https://github.com/DaoChaShao/py-langgraph-basic/commit/0ad93e6724cd801d63c7251a925c76daa38948e7))
+- **graph:** add dynamic command routing with parallel branch processing ([4a7c803](https://github.com/DaoChaShao/py-langgraph-basic/commit/4a7c803b22bcdba27235a35e97a2ec5cc0399ef1))
+- **graph:** add dynamic send functionality with parallel processing ([7ba6cac](https://github.com/DaoChaShao/py-langgraph-basic/commit/7ba6cac169622617c34298ceee89f7a0c7779a7a))
+- **graph:** add LangGraph workflow with DeepSeek AI integration ([2bc5e1a](https://github.com/DaoChaShao/py-langgraph-basic/commit/2bc5e1a0408d34dc9fff9692ae441c9589069319))
 - **graph:** add deferred execution graph with parallel processing ([a3ca65c](https://github.com/DaoChaShao/py-langgraph-basic/commit/a3ca65cb226348f42b1f479424ca3218863c8aa7))
 - **graph:** add conditional branching workflow with DeepSeek integration ([94d8718](https://github.com/DaoChaShao/py-langgraph-basic/commit/94d87186f1953ba26249b5d0961e9cfdd8684890))
 - **graph:** add conditional branching example with parallel processing ([81f5527](https://github.com/DaoChaShao/py-langgraph-basic/commit/81f5527acc5323124aff6189c7e3902b8d5db30d))
