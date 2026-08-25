@@ -1,10 +1,16 @@
 <!-- insertion marker -->
 <a name="0.1.0"></a>
 
-## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-24)
+## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-25)
 
 ### Features
 
+- **retry:** add retry policy demonstration with exponential backoff ([cd266e6](https://github.com/DaoChaShao/py-langgraph-basic/commit/cd266e63e94df3dfe5fb87996664dd7021329b90))
+- **graph:** add configurable recursion limit for langgraph workflow ([dc992ab](https://github.com/DaoChaShao/py-langgraph-basic/commit/dc992abf72d8109f65c9b4c75e5fa548521023dc))
+- **langgraph:** add configurable AI assistant with tool integration ([0e7b95f](https://github.com/DaoChaShao/py-langgraph-basic/commit/0e7b95f964dc8d9d007e5c10a67ceb0280e0b694))
+- **langgraph:** add timeout handling mechanism for LLM requests ([10bd136](https://github.com/DaoChaShao/py-langgraph-basic/commit/10bd1365d645d9f13923f3de302ac593fa2cbe95))
+- **langgraph:** add LangGraph implementation with DeepSeek integration ([69f84e2](https://github.com/DaoChaShao/py-langgraph-basic/commit/69f84e2fde67c04561db00399340246024f13faa))
+- **project:** initialize project with LangGraph and DeepSeek integration ([7f99cfa](https://github.com/DaoChaShao/py-langgraph-basic/commit/7f99cfa44d1ff1feac1d2b955257555ca9ec94ba))
 - **deps:** add langchain dependency to project ([e86b88f](https://github.com/DaoChaShao/py-langgraph-basic/commit/e86b88f265d331f15a78084d20cb50e1944893eb))
 - **dependencies:** add langchain dependency to project ([9dda4b5](https://github.com/DaoChaShao/py-langgraph-basic/commit/9dda4b5bf54bdd51f3cf895ed2bbb0c0c4a6c02c))
 - **tool:** add new Python script for DeepSeek integration and tool handling ([0ad93e6](https://github.com/DaoChaShao/py-langgraph-basic/commit/0ad93e6724cd801d63c7251a925c76daa38948e7))
