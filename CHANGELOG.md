@@ -5,6 +5,7 @@
 
 ### Features
 
+- **changelog:** update changelog with comprehensive LangGraph features ([cabd1a4](https://github.com/DaoChaShao/py-langgraph-basic/commit/cabd1a469cbcd8fa5f7740d8bd2c7501fa9d2265))
 - **graph:** add parent-child state graph with mermaid visualization ([48e2bad](https://github.com/DaoChaShao/py-langgraph-basic/commit/48e2badc5d58dd8af670b8650d45b9436fb98217))
 - **graph:** add parent-child state graph implementation with mermaid visualization ([df80013](https://github.com/DaoChaShao/py-langgraph-basic/commit/df800138e9234bdeb3f7fd8c2a574b538b3f358c))
 - **langgraph:** add interrupt option example with conditional routing ([e007f05](https://github.com/DaoChaShao/py-langgraph-basic/commit/e007f05c8a1a3068a56945afd9677c0c7b9399d2))
