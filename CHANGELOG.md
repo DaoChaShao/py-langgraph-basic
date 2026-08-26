@@ -1,15 +1,22 @@
 <!-- insertion marker -->
 <a name="0.1.0"></a>
 
-## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-25)
+## [0.1.0](https://github.com/DaoChaShao/py-langgraph-basic/compare/2f6979240782e129fc830cdbb796fe308a4efaab...0.1.0) (2026-08-26)
 
 ### Features
 
+- **graph:** add parent-child state graph with mermaid visualization ([48e2bad](https://github.com/DaoChaShao/py-langgraph-basic/commit/48e2badc5d58dd8af670b8650d45b9436fb98217))
+- **graph:** add parent-child state graph implementation with mermaid visualization ([df80013](https://github.com/DaoChaShao/py-langgraph-basic/commit/df800138e9234bdeb3f7fd8c2a574b538b3f358c))
+- **langgraph:** add interrupt option example with conditional routing ([e007f05](https://github.com/DaoChaShao/py-langgraph-basic/commit/e007f05c8a1a3068a56945afd9677c0c7b9399d2))
+- **graph:** add interrupt handling example with conditional routing ([a7b66b0](https://github.com/DaoChaShao/py-langgraph-basic/commit/a7b66b0f9e3e00ca0d1da2e9471ad46771fef626))
+- **chat:** add SQLite integration for message storage with DeepSeek AI ([a780ae8](https://github.com/DaoChaShao/py-langgraph-basic/commit/a780ae8ccec53fc8d93563056f172410ea3206cd))
+- **thread:** add thread ID implementation for conversation management ([c4d63ba](https://github.com/DaoChaShao/py-langgraph-basic/commit/c4d63ba0bd39fd95abdb136c105a744311f06e00))
+- **cache:** add cache implementation with TTL policy ([ceec67c](https://github.com/DaoChaShao/py-langgraph-basic/commit/ceec67cc0aa906cda0ccc9c201fe98ba234c94b5))
+- **langgraph:** add LangGraph implementation with DeepSeek integration ([613ec02](https://github.com/DaoChaShao/py-langgraph-basic/commit/613ec02ab0a46a4c985d291baa496c9f4d45a0b9))
 - **retry:** add retry policy demonstration with exponential backoff ([cd266e6](https://github.com/DaoChaShao/py-langgraph-basic/commit/cd266e63e94df3dfe5fb87996664dd7021329b90))
 - **graph:** add configurable recursion limit for langgraph workflow ([dc992ab](https://github.com/DaoChaShao/py-langgraph-basic/commit/dc992abf72d8109f65c9b4c75e5fa548521023dc))
 - **langgraph:** add configurable AI assistant with tool integration ([0e7b95f](https://github.com/DaoChaShao/py-langgraph-basic/commit/0e7b95f964dc8d9d007e5c10a67ceb0280e0b694))
 - **langgraph:** add timeout handling mechanism for LLM requests ([10bd136](https://github.com/DaoChaShao/py-langgraph-basic/commit/10bd1365d645d9f13923f3de302ac593fa2cbe95))
-- **langgraph:** add LangGraph implementation with DeepSeek integration ([69f84e2](https://github.com/DaoChaShao/py-langgraph-basic/commit/69f84e2fde67c04561db00399340246024f13faa))
 - **project:** initialize project with LangGraph and DeepSeek integration ([7f99cfa](https://github.com/DaoChaShao/py-langgraph-basic/commit/7f99cfa44d1ff1feac1d2b955257555ca9ec94ba))
 - **deps:** add langchain dependency to project ([e86b88f](https://github.com/DaoChaShao/py-langgraph-basic/commit/e86b88f265d331f15a78084d20cb50e1944893eb))
 - **dependencies:** add langchain dependency to project ([9dda4b5](https://github.com/DaoChaShao/py-langgraph-basic/commit/9dda4b5bf54bdd51f3cf895ed2bbb0c0c4a6c02c))
